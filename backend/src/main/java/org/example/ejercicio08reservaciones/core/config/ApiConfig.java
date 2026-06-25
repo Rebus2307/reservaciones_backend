@@ -21,12 +21,13 @@ public class ApiConfig {
                                                 .title("API para la gestión de reservaciones")
                                                 .version("1.0")
                                                 .description("API REST para la gestión de Cuartos y Reservaciones. " +
-                                                                "Incluye autenticación y autorización basada en roles (ADMIN y USER) mediante Spring Security. " +
+                                                                "Incluye autenticación y autorización basada en roles (ADMIN y USER) mediante Spring Security. "
+                                                                +
                                                                 "Use el botón 'Authorize' con un usuario válido (por ejemplo admin/123456) para probar los endpoints protegidos.")
                                                 .contact(new Contact()
-                                                                .name("Cristhian")
-                                                                .email("cristhanatz@gmail.com")
-                                                                .url("https://cristhanatzgmail.com"))
+                                                                .name("Wilfrido")
+                                                                .email("willy2019031000merlin@gmail.com")
+                                                                .url("https://willy2019031000merlin@gmail.com"))
                                                 .license(new License()
                                                                 .name("Apache 2.0")
                                                                 .url("https://www.apache.org/licenses/LICENSE-2.0")))
