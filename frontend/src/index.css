@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; }
+  body {
+    @apply bg-cream text-ink font-sans antialiased;
+  }
+  *:focus-visible {
+    outline: 2px solid #C8A56A;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply font-mono text-[11px] uppercase tracking-[0.22em] text-brass;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 font-medium text-sm px-4 py-2.5 rounded-lg transition-all duration-150 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-pine text-cream hover:bg-pine2 shadow-sm;
+  }
+  .btn-brass {
+    @apply btn bg-brass text-ink hover:bg-brass2;
+  }
+  .btn-ghost {
+    @apply btn bg-transparent text-pine hover:bg-pine/5;
+    border: 1px solid rgba(30,58,48,.18);
+  }
+  .btn-danger {
+    @apply btn bg-transparent text-wine;
+    border: 1px solid rgba(122,46,46,.22);
+  }
+  .field {
+    @apply w-full px-3.5 py-2.5 rounded-lg bg-linen text-ink text-sm focus:bg-white transition-colors;
+    border: 1px solid rgba(20,32,27,.14);
+  }
+  .field::placeholder { color: rgba(20,32,27,.35); }
+  .field:focus {
+    border-color: #C8A56A;
+  }
+  .label {
+    @apply block text-[12px] font-medium text-ink/60 mb-1.5;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-medium font-mono uppercase tracking-wider;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
